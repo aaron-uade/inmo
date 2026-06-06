@@ -8,7 +8,7 @@ interface SelectOption {
 interface FormSelectProps {
   label: string;
   name: string;
-  options: SelectOption[];
+  options: readonly SelectOption[];
   value: string;
   onChange: (e: React.ChangeEvent<HTMLSelectElement>) => void;
   error?: string;
